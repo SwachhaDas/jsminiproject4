@@ -1,0 +1,152 @@
+/* MAIN */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.darkmode {
+    background: #1a1a1a;
+    color: white;
+}
+
+/* Titles */
+.title {
+    font-size: 32px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+/* Card Box */
+.box {
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 450px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.darkmode .box {
+    background: black;
+}
+/* Dark / Light Mode icon color */
+.iconBtn i {
+    color: white;  /* default for darkmode */
+    transition: 0.3s;
+}
+
+body:not(.darkmode) .iconBtn i {
+    color: black;  /* light mode */
+}
+/* Password show/hide icon color */
+.passwordWrapper button i {
+    color: black; /* default for light mode */
+    transition: 0.3s;
+}
+
+body.darkmode .passwordWrapper button i {
+    color: white; /* dark mode icon color */
+}
+
+
+/* Bulb */
+.bulb {
+    width: 180px;
+    transition: 0.4s;
+}
+
+.bulb.glow {
+    filter: drop-shadow(0 0 25px yellow);
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 25px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.success { background: #28a745; }
+.danger { background: #dc3545; }
+
+/* Dark Mode Icon */
+.iconBtn {
+    background: none;
+    border: none;
+    font-size: 45px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.iconBtn:hover {
+    transform: rotate(25deg);
+}
+
+/* Counter */
+.counter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.counter input {
+    width: 80px;
+    font-size: 20px;
+    text-align: center;
+    padding: 8px;
+}
+
+.round {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: dodgerblue;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.round:hover {
+    transform: scale(1.12);
+}
+
+/* Password */
+.passwordWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.passwordWrapper input {
+    width: 200px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.passwordWrapper button {
+    background: none;
+    border: none;
+    font-size: 22px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
